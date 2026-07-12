@@ -4,7 +4,7 @@
 
 YouTubeチャンネル「三次元ポケット」の動画のおまけツールとして公開しています。
 
-- 動画: <動画URL>
+- 動画: https://www.youtube.com/watch?v=1TQs_uP2c9E
 
 ## ダウンロード（Windows）
 
